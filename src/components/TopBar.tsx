@@ -10,9 +10,9 @@ export default function TopBar() {
               <Phone size={14} />
               <span>+251 98 028 6565</span>
             </a>
-            <a href="mailto:info@shgconsortiumeth.org" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
+            <a href="mailto:consortiumshg@cosap.org.et" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
               <Mail size={14} />
-              <span>info@shgconsortiumeth.org</span>
+              <span>consortiumshg@cosap.org.et</span>
             </a>
           </div>
           <div className="flex items-center gap-4">

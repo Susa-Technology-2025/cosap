@@ -35,7 +35,7 @@ const SEO_BY_PATH: Record<string, SEOConfig> = {
   },
   '/contact': {
     title: 'Contact Us | CoSAP Ethiopia',
-    description: 'Contact CoSAP Ethiopia — Consortium of Self Help Group Approach Promoters. Reach us at info@shgconsortiumeth.org or +251 98 028 6565. Office in Addis Ababa, Ethiopia.',
+    description: 'Contact CoSAP Ethiopia — Consortium of Self Help Group Approach Promoters. Reach us at consortiumshg@cosap.org.et or +251 98 028 6565. Office in Addis Ababa, Ethiopia.',
     keywords: 'contact CoSAP, CoSAP email, CoSAP phone, CoSAP address, CoSAP Ethiopia contact',
   },
   '/donate': {

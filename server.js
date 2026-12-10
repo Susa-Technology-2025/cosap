@@ -281,7 +281,7 @@ if (!fs.existsSync(CONTACT_FILE)) {
  * This endpoint:
  * 1. Validates the form data
  * 2. Stores the message in a local JSON file
- * 3. Sends an email notification to info@shgconsortiumeth.org
+ * 3. Sends an email notification to consortiumshg@cosap.org.et
  */
 app.post('/api/contact', async (req, res) => {
   try {
@@ -327,7 +327,7 @@ app.post('/api/contact', async (req, res) => {
     contacts.push(contactEntry);
     fs.writeFileSync(CONTACT_FILE, JSON.stringify(contacts, null, 2));
 
-    // Send email notification to info@shgconsortiumeth.org
+    // Send email notification to consortiumshg@cosap.org.et
     const emailContent = `
 New Contact Form Submission
 ============================
@@ -363,7 +363,7 @@ This message was submitted via the CoSAP website contact form.
 
         await transporter.sendMail({
           from: `"CoSAP Website" <${process.env.SMTP_USER}>`,
-          to: 'info@shgconsortiumeth.org',
+          to: 'consortiumshg@cosap.org.et',
           replyTo: email,
           subject: `New Contact: ${subject}`,
           text: emailContent,
@@ -386,7 +386,7 @@ This message was submitted via the CoSAP website contact form.
             </div>
           `
         });
-        console.log(`[EMAIL] Notification sent to info@shgconsortiumeth.org`);
+        console.log(`[EMAIL] Notification sent to consortiumshg@cosap.org.et`);
       } catch (emailError) {
         console.error('[EMAIL] Failed to send notification:', emailError.message);
       }

@@ -105,7 +105,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Email</h4>
-                    <a href="mailto:info@shgconsortiumeth.org" className="text-gray-600 hover:text-[#0047AB] transition-colors block">info@shgconsortiumeth.org</a>
+                    <a href="mailto:consortiumshg@cosap.org.et" className="text-gray-600 hover:text-[#0047AB] transition-colors block">consortiumshg@cosap.org.et</a>
                   </div>
                 </div>
               </div>

@@ -219,8 +219,8 @@ export default function Donate() {
               </p>
               <p className="text-gray-500 text-sm mt-2">
                 For international transfers, please include the SWIFT code and notify us at
-                <a href="mailto:info@shgconsortiumeth.org" className="text-[#0047AB] hover:underline ml-1 font-medium">
-                  info@shgconsortiumeth.org
+                <a href="mailto:consortiumshg@cosap.org.et" className="text-[#0047AB] hover:underline ml-1 font-medium">
+                  consortiumshg@cosap.org.et
                 </a> after sending.
               </p>
             </div>
@@ -332,8 +332,8 @@ export default function Donate() {
                 <span className="flex-shrink-0 w-7 h-7 bg-[#0047AB] text-white rounded-full flex items-center justify-center text-sm font-bold">4</span>
                 <span className="pt-0.5">
                   After sending your donation, please notify us at
-                  <a href="mailto:info@shgconsortiumeth.org" className="text-[#0047AB] hover:underline font-medium mx-1">
-                    info@shgconsortiumeth.org
+                  <a href="mailto:consortiumshg@cosap.org.et" className="text-[#0047AB] hover:underline font-medium mx-1">
+                    consortiumshg@cosap.org.et
                   </a>
                   with the transfer receipt so we can acknowledge your contribution.
                 </span>
@@ -349,10 +349,10 @@ export default function Donate() {
               partnership opportunities. Reach out to us using the contact details below.
             </p>
             <div className="grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-sm">
-              <a href="mailto:info@shgconsortiumeth.org" className="bg-white/10 hover:bg-white/20 transition-colors rounded-xl p-4 flex flex-col items-center gap-2">
+              <a href="mailto:consortiumshg@cosap.org.et" className="bg-white/10 hover:bg-white/20 transition-colors rounded-xl p-4 flex flex-col items-center gap-2">
                 <Mail size={24} />
                 <span className="font-medium">Email</span>
-                <span className="text-white/70 text-xs break-all">info@shgconsortiumeth.org</span>
+                <span className="text-white/70 text-xs break-all">consortiumshg@cosap.org.et</span>
               </a>
               <a href="tel:+251980286565" className="bg-white/10 hover:bg-white/20 transition-colors rounded-xl p-4 flex flex-col items-center gap-2">
                 <Phone size={24} />

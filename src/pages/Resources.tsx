@@ -165,7 +165,7 @@ export default function Resources() {
             please don't hesitate to contact us.
           </p>
           <a 
-            href="mailto:info@shgconsortiumeth.org"
+            href="mailto:consortiumshg@cosap.org.et"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#0047AB] text-white font-medium rounded-full hover:bg-[#003380] transition-colors"
           >
             Contact Us
