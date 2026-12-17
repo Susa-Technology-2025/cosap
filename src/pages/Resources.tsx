@@ -7,6 +7,7 @@ export default function Resources() {
       icon: FolderOpen,
       description: "Official documents including registration certificates, bylaws, and governance documents that establish CoSAP's legal framework and operational guidelines.",
       items: [
+        { name: "CoSAP Organizational Profile 2026", size: "1.4 MB", url: "/reports/cosap-organizational-profile-2026.pdf", isNew: true },
         { name: "CoSAP Registration Certificate", size: "2.5 MB", url: "#" },
         { name: "Organizational Bylaws", size: "1.8 MB", url: "#" },
         { name: "Code of Conduct", size: "850 KB", url: "#" },
@@ -50,7 +51,6 @@ export default function Resources() {
         { name: "Ras Agez Newsletter - July to September 2026 (Issue 25)", size: "2.1 MB", url: "/reports/ras-agez-newsletter-jul-sep-2026.pdf", isNew: true },
         { name: "Ras Agez Newsletter - April to June 2026 (Issue 24)", size: "3.4 MB", url: "/reports/ras-agez-newsletter-apr-jun-2026.pdf", isNew: true },
         { name: "Ras Agez Newsletter - January to March 2026 (Issue 23)", size: "2.8 MB", url: "/reports/ras-agez-newsletter-jan-mar-2026.pdf", isNew: true },
-        { name: "CoSAP Organizational Profile 2026", size: "1.4 MB", url: "/reports/cosap-organizational-profile-2026.pdf", isNew: true },
         { name: "Ras Agez Newsletter - January to March 2025", size: "772 KB", url: "/reports/ras-agez-newsletter-jan-mar-2025.pdf" },
         { name: "Ras Agez Newsletter - Jan-Jun 2025", size: "4.2 MB", url: "/reports/ras-agez-newsletter-2025.pdf" },
         { name: "Newsletter - July to December 2024", size: "3.8 MB", url: "/reports/newsletter-july-dec-2024.pdf" },
