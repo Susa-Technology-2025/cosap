@@ -47,6 +47,10 @@ export default function Resources() {
       icon: Newspaper,
       description: "Research papers, assessment reports, newsletters, and publications on SHG approach and women's empowerment in Ethiopia.",
       items: [
+        { name: "Ras Agez Newsletter - July to September 2026 (Issue 25)", size: "2.1 MB", url: "/reports/ras-agez-newsletter-jul-sep-2026.pdf", isNew: true },
+        { name: "Ras Agez Newsletter - April to June 2026 (Issue 24)", size: "3.4 MB", url: "/reports/ras-agez-newsletter-apr-jun-2026.pdf", isNew: true },
+        { name: "Ras Agez Newsletter - January to March 2026 (Issue 23)", size: "2.8 MB", url: "/reports/ras-agez-newsletter-jan-mar-2026.pdf", isNew: true },
+        { name: "CoSAP Organizational Profile 2026", size: "1.4 MB", url: "/reports/cosap-organizational-profile-2026.pdf", isNew: true },
         { name: "Ras Agez Newsletter - January to March 2025", size: "772 KB", url: "/reports/ras-agez-newsletter-jan-mar-2025.pdf" },
         { name: "Ras Agez Newsletter - Jan-Jun 2025", size: "4.2 MB", url: "/reports/ras-agez-newsletter-2025.pdf" },
         { name: "Newsletter - July to December 2024", size: "3.8 MB", url: "/reports/newsletter-july-dec-2024.pdf" },
@@ -137,9 +141,14 @@ export default function Resources() {
                         className="flex items-center justify-between p-4 bg-white rounded-lg hover:shadow-md transition-shadow group"
                       >
                         <div className="flex items-center gap-3">
-                          <FileText size={20} className="text-[#0047AB]" />
-                          <span className="text-gray-700 font-medium group-hover:text-[#0047AB] transition-colors text-sm">
+                          <FileText size={20} className="text-[#0047AB] shrink-0" />
+                          <span className="text-gray-700 font-medium group-hover:text-[#0047AB] transition-colors text-sm flex items-center gap-2 flex-wrap">
                             {item.name}
+                            {item.isNew && (
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#0047AB] text-white text-[10px] font-bold tracking-wide uppercase shrink-0">
+                                New
+                              </span>
+                            )}
                           </span>
                         </div>
                         <div className="flex items-center gap-3">
@@ -165,7 +174,7 @@ export default function Resources() {
             please don't hesitate to contact us.
           </p>
           <a 
-            href="mailto:consortiumshg@cosap.org.et"
+            href="mailto:info@cosap.org.et"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#0047AB] text-white font-medium rounded-full hover:bg-[#003380] transition-colors"
           >
             Contact Us
